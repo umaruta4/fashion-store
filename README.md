@@ -22,4 +22,4 @@ Landing page e-commerce fashion simpel dengan HTML + Tailwind CSS.
 - Ubah warna di config Tailwind
 
 ## Demo
-https://username.github.io/fashion-store
+https://umaruta4.github.io/fashion-store
